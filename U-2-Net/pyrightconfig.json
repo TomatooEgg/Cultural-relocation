@@ -1,0 +1,6 @@
+{
+    "exclude": [
+        "sgh_outputs_all",
+        "sgh_outputs"
+    ]
+}
